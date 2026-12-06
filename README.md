@@ -9,8 +9,8 @@ The world's news of Saturday 5 December 2026 on a single 1024-pixel front page.
 What the page holds:
 
 - Three lead stories: Russia's strikes on Ukraine and the Kaniv dam, the end of the Reko Diq mine siege in Pakistan, and the Saudi-Houthi escalation over Riyadh.
-- Ten more stories with a drawn scene each, from Fort Hood to the Gambia's marble vote, Beirut, Plateau State, Tianwen-2 and the Abu Dhabi Grand Prix.
-- A map pinning those 13 stories, a list of 37 shorter items, and a numbers bar.
+- Ten more stories with a drawn scene each, from Fort Hood to the Gambia's marble vote, Beirut, Gaza's flooded tent camps, Plateau State, Tianwen-2 and bitcoin's slide.
+- A map pinning those 13 stories, a list of 32 shorter items, and a numbers bar.
 - A source line and a confidence badge (confirmed, official, reported or claim) on every card.
 - A date check naming nearby stories left out because they belong to 4 December or earlier.
 
